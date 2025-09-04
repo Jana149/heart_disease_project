@@ -1,0 +1,2 @@
+1. Run: streamlit run ui/app.py
+2. In another terminal: ngrok http 8501
